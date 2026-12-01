@@ -1,5 +1,5 @@
 ## Shaonan Wu (武少楠) 
-### <span style="color: #159997;">Please contact me with this email: shaonanwu[AT]stu.xjtu.edu.cn (School) or eureka_wu_123@163.com (Personal) </span>
+### <span style="color: #159997;">Please contact me with this email: shaonanwu[AT]stu.xjtu.edu.cn (School) or eureka_wu_123[AT]163.com (Personal) </span>
 
 Shaonan Wu is a second-year Ph.D. student in the School of Artificial Intelligence at Xi'an Jiaotong University (XJTU). Previously, he was a joint Ph.D. student with Microsoft Research Asia and XJTU, co-supervised by Dr. Ping Wei and Dr. Nan Duan. He received his B.S. degree in Artificial Intelligence from XJTU in 2024. His research interests include machine reasoning and foundation models.
 
@@ -29,7 +29,7 @@ Shaonan Wu is a second-year Ph.D. student in the School of Artificial Intelligen
 - **JoyAI Video**
  <br> JD Future Academy
  <br> Constructing the rebalance pipeline for continual training from 2025.11 - 2026.3.
- <br> Enhancing the physical plausibility of JoyVIdeo from 2026.6 - 2026.10.
+ <br> Enhancing the physical plausibility of JoyVideo from 2026.6 - 2026.10.
 
 ### Selected Honors
 - [2024/6] Outstanding graduates of XJTU.
